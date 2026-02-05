@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-grey200: #D8D8D8;
+  --color-blue100: #E5EAF1;
+  --color-blue50: #F6FAFF;
+  --color-black: #000000;
+
+  --font-primary: "Josefin Sans", sans-serif;
+  --font-secondary: "Alata", sans-serif;
+
+  --text-t1: 72px;
+  --text-t2: 48px;
+  --text-t3: 40px;
+  --text-t4: 32px;
+  --text-t5: 24px;
+  --text-t6: 15px;
+  --text-t7: 14px;
+
+  --animate-fade-in-scale: fade-in-scale 0.3s ease-out;
+
+  @keyframes fade-in-scale {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+}
+
+@layer base {
+  h1 { @apply text-t3 sm:text-t1 text-white font-primary font-light leading-12 sm:leading-20; }
+  h2 { @apply text-t4 sm:text-t2 font-primary uppercase font-light leading-12; }
+  h3 { @apply text-t5 lg:text-t4 text-white font-primary uppercase font-light leading-8; }
+  body { @apply font-normal text-black text-t6 font-secondary leading-7; }
+}
+
+@layer utilities {
+  .container-pro { @apply max-w-[1440px] mx-auto px-4 sm:px-8; }
+  .pd-md { @apply py-[40px] sm:py-[64px]; }
+  .pd-lg { @apply py-[64px] sm:py-[100px]; }
+  .pd-sm { @apply py-[32px] sm:py-[40px]; }
+  
+  .link-style { @apply text-white font-secondary text-t6; }
+  .hidden-link-style { @apply text-white font-secondary text-t5 font-normal }
+}
